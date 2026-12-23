@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Miejska taksówka</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Taksówka">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="claude:search" content="Prosta gra przeglądarkowa: jazda taksówką po mieście oglądanym z góry. Gracz ściga się z innymi taksówkami do pasażerów, wiezie ich do wskazanego punktu przed upływem czasu i zbiera punkty, a za kolizje traci punkty. Miasto jest większe niż ekran i przesuwa się za taksówką, a strzałki i mapka pokazują drogę. Zmiana trwa 12 godzin gry, czyli 3, 6 lub 9 minut naprawdę. Sterowanie strzałkami, WASD lub dużymi przyciskami dotykowymi. Top-down taxi game, arcade driving.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
@@ -937,5 +944,6 @@ reset();
 requestAnimationFrame(loop);
 }
 </script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>
 </html>
